@@ -1,0 +1,144 @@
+- Entities:
+  - Argument1: 10
+    Argument2: 0
+    Command: 0
+    Level: 0
+    Medal: 0
+    ObjectId: 1109
+    PositionX: 1980
+    PositionY: 44
+    PositionZ: 630
+    ReactionCommand: 0
+    RotationX: 0
+    RotationY: -1.3962633609771729
+    RotationZ: 0
+    Serial: 213
+    SpawnArgument: 0
+    SpawnDelay: 60
+    SpawnRange: 0
+    SpawnType: 2
+  - Argument1: 10
+    Argument2: 0
+    Command: 0
+    Level: 0
+    Medal: 0
+    ObjectId: 1109
+    PositionX: 1980
+    PositionY: 44
+    PositionZ: 630
+    ReactionCommand: 0
+    RotationX: 0
+    RotationY: -1.3962633609771729
+    RotationZ: 0
+    Serial: 214
+    SpawnArgument: 0
+    SpawnDelay: 60
+    SpawnRange: 0
+    SpawnType: 2
+  EventActivators:
+  - Flags: 0
+    OffBgGroup: 0
+    OnBgGroup: 0
+    Option: 0
+    PositionX: 999.3757934570312
+    PositionY: -125
+    PositionZ: 299.1481018066406
+    RotationX: 0
+    RotationY: 0
+    RotationZ: 0
+    ScaleX: 701.531982421875
+    ScaleY: 175
+    ScaleZ: 749.5549926757812
+    Shape: 1
+    Type: 0
+  Flag: 1
+  Id: 506
+  ReturnParameters:
+  - Argument04: 0
+    Argument08: 0
+    Argument0c: 0
+    EntryType: 0
+    Id: 0
+    Rate: 0
+    Type: 0
+  - Argument04: 0
+    Argument08: 0
+    Argument0c: 0
+    EntryType: 0
+    Id: 0
+    Rate: 0
+    Type: 0
+  - Argument04: 0
+    Argument08: 0
+    Argument0c: 0
+    EntryType: 0
+    Id: 0
+    Rate: 0
+    Type: 0
+  Signals:
+  - Action: 0
+    Argument: 507
+    Padding05: 0
+    Padding06: 0
+    Padding07: 0
+    SignalId: 82
+  Teleport:
+    Door: 0
+    Place: 0
+    Unknown: 0
+    World: 60
+  Type: 2
+  Unk20: 0
+  Unk24: 0
+  WalkPath: []
+- Entities: []
+  EventActivators:
+  - Flags: 0
+    OffBgGroup: 0
+    OnBgGroup: 0
+    Option: 0
+    PositionX: -373.8492126464844
+    PositionY: -25
+    PositionZ: -259.22149658203125
+    RotationX: 0
+    RotationY: 0.6831965446472168
+    RotationZ: 0
+    ScaleX: 679.6605224609375
+    ScaleY: 225
+    ScaleZ: 1057.6099853515625
+    Shape: 1
+    Type: 0
+  Flag: 0
+  Id: 507
+  ReturnParameters:
+  - Argument04: 0
+    Argument08: 0
+    Argument0c: 0
+    EntryType: 0
+    Id: 0
+    Rate: 0
+    Type: 0
+  - Argument04: 0
+    Argument08: 0
+    Argument0c: 0
+    EntryType: 0
+    Id: 0
+    Rate: 0
+    Type: 0
+  - Argument04: 0
+    Argument08: 0
+    Argument0c: 0
+    EntryType: 0
+    Id: 0
+    Rate: 0
+    Type: 0
+  Signals: []
+  Teleport:
+    Door: 0
+    Place: 82
+    Unknown: 0
+    World: 0
+  Type: 3
+  Unk20: 0
+  Unk24: 0
+  WalkPath: []

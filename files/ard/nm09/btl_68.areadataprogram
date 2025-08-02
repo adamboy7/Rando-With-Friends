@@ -1,0 +1,7 @@
+Program 0x44
+AllocEnemy 2097152
+AllocPacket 524288
+Party W_FRIEND
+Mission 0x71 "NM09_MS104"
+Spawn "b_40"
+Spawn "b_51"

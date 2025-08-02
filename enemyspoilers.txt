@@ -1,0 +1,319 @@
+BOSSES
+	Armor Xemnas I became Armor Xemnas II
+	Armor Xemnas II became Xemnas (Data)
+	Axel (Data) became Hayner
+	Axel I became Grim Reaper I
+	Axel II became Hayner
+	Barbossa became Hostile Program
+	Blizzard Lord became Shan-Yu
+	Blizzard Lord (Cups) became Dark Thorn
+	Cerberus became Zexion (Data)
+	Cerberus (Cups) became Sephiroth
+	Cloud became Sark
+	Cloud (1) became Seifer (2)
+	Cloud (2) became Riku
+	Dark Thorn became Volcano Lord
+	Demyx became Hostile Program
+	Demyx (Data) became Hostile Program
+	Final Xemnas became Hydra
+	Final Xemnas (Data) became Hydra
+	Grim Reaper I became Hydra
+	Grim Reaper II became Xaldin
+	Groundshaker became Axel I
+	Hades Cups became Riku
+	Hades Escape became The Experiment
+	Hades I became Riku
+	Hades II became Sephiroth
+	Hades II (1) became Scar
+	Hercules became Sark
+	Hostile Program became Lexaeus (Data)
+	Hydra became Volcano Lord
+	Jafar became Armor Xemnas II
+	Larxene became Saix
+	Larxene (Data) became Saix
+	Leon became Past Pete
+	Leon (1) became Armor Xemnas II
+	Leon (2) became Volcano Lord
+	Leon (3) became Volcano Lord
+	Lexaeus became Barbossa
+	Lexaeus (Data) became Barbossa
+	Luxord became Setzer
+	Luxord (Data) became Setzer
+	MCP became Saix
+	Marluxia became Riku
+	Marluxia (Data) became Riku
+	Oogie Boogie became Axel I
+	Past Pete became Vexen
+	Pete Cups became The Experiment
+	Pete OC II became Setzer
+	Pete TR became Xemnas (Data)
+	Prison Keeper became Axel I
+	Riku became Armor Xemnas II
+	Roxas became Barbossa
+	Roxas (Data) became Barbossa
+	Saix became Scar
+	Saix (Data) became Scar
+	Sark became Armor Xemnas II
+	Scar became The Experiment
+	Seifer (1) became Cerberus
+	Seifer (2) became Shadow Roxas
+	Seifer (3) became The Experiment
+	Seifer (4) became Volcano Lord
+	Sephiroth became Xaldin (Data)
+	Shadow Stalker became Cerberus
+	Shan-Yu became Demyx
+	Storm Rider became Hayner
+	Terra became Past Pete
+	The Beast became Volcano Lord
+	The Experiment became Twilight Thorn
+	Thresholder became Prison Keeper
+	Tifa became Axel I
+	Tifa (1) became Shan-Yu
+	Tifa (2) became Volcano Lord
+	Twilight Thorn became Twilight Thorn
+	Vexen became Terra
+	Vexen (Data) became Terra
+	Volcano Lord became Grim Reaper I
+	Volcano Lord (Cups) became Blizzard Lord
+	Xaldin became Sephiroth
+	Xaldin (Data) became Sephiroth
+	Xemnas became Pete TR
+	Xemnas (Data) became Pete TR
+	Xigbar became Vexen
+	Xigbar (Data) became Vexen
+	Yuffie became Riku
+	Yuffie (1) became Seifer
+	Yuffie (2) became Riku
+	Yuffie (3) became Armor Xemnas II
+	Zexion became Past Pete
+	Zexion (Data) became Past Pete
+
+ENEMIES
+	Aerial Knocker became Lance Warrior
+	Aerial Knocker (1 0) became Lance Warrior
+	Aerial Viking became Aerial Viking
+	Aeriel Champ became Lance Soldier
+	Aeroplane became Aeroplane WI
+	Aeroplane WI became Aeroplane
+	Air Pirate became Air Pirate (1 0)
+	Air Pirate (1 0) became Air Pirate
+	Armored Knight became Neoshadow (1 0)
+	Armored Knight (90 0) became Neoshadow (1 0)
+	Armored Knight (NM) became Neoshadow (NM)
+	Assassin became Gambler (90 0)
+	Assault Rider became Assault Rider
+	Beffudler became Driller Mole
+	Berserker became Dragoon (99 0)
+	Bolt Tower became Bolt Tower DC
+	Bolt Tower (1) became Bolt Tower DC
+	Bolt Tower (MU) became Bolt Tower (RAW)
+	Bolt Tower (RAW) became Bolt Tower
+	Bolt Tower DC became Bolt Tower DC
+	Bomb Bell A became Hook Bat AL (13 0)
+	Bookmaster became Fat Bandit (1 0)
+	Bookmaster (TR) became Fat Bandit (Passive)
+	Camo Cannon became Fortuneteller (Zipliner)
+	Cannon Gun became Fortuneteller
+	Cannon Gun (1) became Fortuneteller (Zipliner)
+	Cannon Gun WI became Fortuneteller (Zipliner)
+	Creeper became Dancer (99 0)
+	Creeper Plant became Creeper Plant
+	Creeper Plant (NM) became Creeper Plant (NM)
+	Crescendo became Magnum Loader
+	Crimson Jazz became Devastator (Ranged Start)
+	Crimson Jazz (1 0) became Devastator
+	Crimson Jazz (Zipliner) became Devastator (Ranged Start)
+	Crimson Jazz AL became Fortuneteller (AL) (1 30)
+	Crimson Jazz AL (12 0) became Fortuneteller (AL) (7 0)
+	Crimson Jazz AL (8 1) became Fortuneteller (AL) (10 0)
+	Dancer became Dusk (99 0)
+	Dancer (99 0) became Dusk (99 0)
+	Devastator became Bookmaster
+	Devastator (Ranged Start) became Bookmaster
+	Devastator (Ranged) became Bookmaster
+	Dragoon became Morning Star (99 0)
+	Dragoon (99 0) became Morning Star
+	Driller Mole became Luna Bandit (1 0)
+	Driller Mole NM became Luna Bandit (1 0)
+	Dusk became Armored Knight (90 0)
+	Dusk (99 0) became Armored Knight (90 0)
+	Emerald Blues became Trick Ghost (NM)
+	Emerald Blues (TR) became Trick Ghost (NM)
+	Emerald Blues NM became Trick Ghost (NM)
+	Fat Bandit became Toy Soldier NM
+	Fat Bandit (1 0) became Toy Soldier NM
+	Fat Bandit (Passive) became Toy Soldier NM
+	Fiery Globe became Hook Bat (20 0)
+	Fiery Globe Treasure Room became Beffudler
+	Fortuneteller became Cannon Gun WI
+	Fortuneteller (AL) became Crimson Jazz AL (8 1)
+	Fortuneteller (AL) (1 30) became Crimson Jazz AL (8 1)
+	Fortuneteller (AL) (10 0) became Crimson Jazz AL (12 0)
+	Fortuneteller (AL) (10 32) became Crimson Jazz AL (8 1)
+	Fortuneteller (AL) (13 0) became Crimson Jazz AL (12 0)
+	Fortuneteller (AL) (13 32) became Crimson Jazz AL (12 0)
+	Fortuneteller (AL) (14 20) became Crimson Jazz AL
+	Fortuneteller (AL) (6 30) became Crimson Jazz AL (8 1)
+	Fortuneteller (AL) (7 0) became Crimson Jazz AL
+	Fortuneteller (Zipliner) became Cannon Gun WI
+	Gambler became Aeriel Champ
+	Gambler (5 0) became Aeriel Champ
+	Gambler (90 0) became Aeriel Champ
+	Gambler (99 0) became Aeriel Champ
+	Gargoyle Knight became Icy Cube
+	Gargoyle Knight (30 0) became Icy Cube
+	Gargoyle Knight (32 0) became Icy Cube
+	Gargoyle Knight (34 0) became Icy Cube
+	Gargoyle Knight (36 0) became Icy Cube
+	Gargoyle Warrior became Nightwalker
+	Gargoyle Warrior (40 0) became Nightwalker
+	Gargoyle Warrior (42 0) became Nightwalker
+	Gargoyle Warrior (44 0) became Nightwalker
+	Gargoyle Warrior (46 0) became Nightwalker
+	Graveyard NM became Graveyard NM
+	Hammer Frame became Shadow (RAW) (99 0)
+	Hammer Frame (99 0) became Shadow (RAW)
+	Hammer Frame WI became Shadow WI
+	Hook Bat became Driller Mole
+	Hook Bat (20 0) became Driller Mole
+	Hook Bat AL became Rapid Thruster AL (2 0)
+	Hook Bat AL (1 0) became Rapid Thruster AL (1 0)
+	Hook Bat AL (1 31) became Rapid Thruster AL (7 0)
+	Hook Bat AL (10 0) became Rapid Thruster AL (12 0)
+	Hook Bat AL (11 0) became Rapid Thruster AL (4 30)
+	Hook Bat AL (12 0) became Rapid Thruster AL (6 31)
+	Hook Bat AL (13 0) became Rapid Thruster AL (11 0)
+	Hook Bat AL (13 31) became Rapid Thruster AL (6 0)
+	Hook Bat AL (14 0) became Rapid Thruster AL (14 30)
+	Hook Bat AL (15 30) became Rapid Thruster AL (2 0)
+	Hook Bat AL (2 0) became Rapid Thruster AL (12 32)
+	Hook Bat AL (3 0) became Rapid Thruster AL (2 0)
+	Hook Bat AL (3 20) became Rapid Thruster AL (14 0)
+	Hook Bat AL (3 30) became Rapid Thruster AL (14 30)
+	Hook Bat AL (5 0) became Rapid Thruster AL (12 17)
+	Hook Bat AL (6 0) became Rapid Thruster AL (8 30)
+	Hook Bat AL (7 0) became Rapid Thruster AL (11 0)
+	Hook Bat AL (8 32) became Rapid Thruster AL (12 32)
+	Hook Bat AL (9 0) became Rapid Thruster AL (6 31)
+	Hot Rod became Living Bone
+	Hot Rod WI became Living Bone
+	Icy Cube became Soldier (99 0)
+	Icy Cube Treasure Room became Soldier (WI)
+	Iron Hammer became Shadow WI
+	Lance Soldier became Creeper
+	Lance Warrior became Creeper
+	Large Body became Large Body WI
+	Large Body WI became Large Body
+	Living Bone became Berserker
+	Living Bone (Headless with Necromancer) became Berserker
+	Living Bone (Necromancer) became Berserker
+	Luna Bandit became Assassin
+	Luna Bandit (1 0) became Assassin
+	Mad Ride became Living Bone
+	Magic Phantom became Emerald Blues
+	Magnum Loader became Rapid Thruster (RAW)
+	Minute Bomb became Minute Bomb WI
+	Minute Bomb (99 0) became Minute Bomb WI
+	Minute Bomb WI became Minute Bomb
+	Morning Star became Hot Rod
+	Morning Star (99 0) became Hot Rod
+	Necromancer became Silver Rock
+	Neoshadow became Strafer RAW (0 10)
+	Neoshadow (1 0) became Strafer RAW
+	Neoshadow (44 0) became Strafer RAW
+	Neoshadow (99 0) became Strafer RAW (0 10)
+	Neoshadow (NM) became Strafer
+	Nightwalker became Wight Knight NM
+	Rabid Dog became Fiery Globe
+	Rapid Thruster became Iron Hammer
+	Rapid Thruster (1 0) became Iron Hammer
+	Rapid Thruster (90 0) became Iron Hammer
+	Rapid Thruster (RAW) became Hammer Frame WI
+	Rapid Thruster (RAW) (1 0) became Hammer Frame WI
+	Rapid Thruster (Zipliner) became Iron Hammer
+	Rapid Thruster AL became Bomb Bell A
+	Rapid Thruster AL (1 0) became Bomb Bell A
+	Rapid Thruster AL (10 31) became Bomb Bell A
+	Rapid Thruster AL (11 0) became Bomb Bell A
+	Rapid Thruster AL (12 0) became Bomb Bell A
+	Rapid Thruster AL (12 17) became Bomb Bell A
+	Rapid Thruster AL (12 32) became Bomb Bell A
+	Rapid Thruster AL (13 0) became Bomb Bell A
+	Rapid Thruster AL (14 0) became Bomb Bell A
+	Rapid Thruster AL (14 30) became Bomb Bell A
+	Rapid Thruster AL (2 0) became Bomb Bell A
+	Rapid Thruster AL (2 32) became Bomb Bell A
+	Rapid Thruster AL (3 0) became Bomb Bell A
+	Rapid Thruster AL (4 30) became Bomb Bell A
+	Rapid Thruster AL (5 0) became Bomb Bell A
+	Rapid Thruster AL (6 0) became Bomb Bell A
+	Rapid Thruster AL (6 31) became Bomb Bell A
+	Rapid Thruster AL (7 0) became Bomb Bell A
+	Rapid Thruster AL (8 30) became Bomb Bell A
+	Rapid Thruster AL (9 0) became Bomb Bell A
+	Rapid Thruster WI became Hammer Frame WI
+	Reckless became Bookmaster (TR)
+	Runemaster became Fat Bandit
+	Samurai became Gargoyle Warrior (46 0)
+	Samurai (99 0) became Gargoyle Warrior
+	Shadow became Gargoyle Knight (36 0)
+	Shadow (1 0) became Gargoyle Knight
+	Shadow (Aggressive) became Gargoyle Knight
+	Shadow (NM) became Gargoyle Knight (34 0)
+	Shadow (RAW) became Gargoyle Knight
+	Shadow (RAW) (99 0) became Gargoyle Knight (30 0)
+	Shadow WI became Gargoyle Knight (30 0)
+	Shaman became Silver Rock (1 0)
+	Shaman (1 0) became Silver Rock
+	Silver Rock became Shaman
+	Silver Rock (1 0) became Shaman
+	Sniper became Sorcerer
+	Soldier became Samurai
+	Soldier (1 0) became Samurai
+	Soldier (99 0) became Samurai (99 0)
+	Soldier (TR) became Samurai
+	Soldier (WI) became Samurai (99 0)
+	Soldier NM became Samurai
+	Sorcerer became Sniper
+	Spring Metal became Trick Ghost (NM)
+	Strafer became Crescendo
+	Strafer RAW became Crescendo
+	Strafer RAW (0 10) became Crescendo
+	Surveillance Robot became Magic Phantom
+	Surveillance Robot (TR) became Magic Phantom
+	Surveillance Robot (TR) (2 0) became Magic Phantom
+	Tornado Step became Tornado Step
+	Toy Soldier became Crimson Jazz (Zipliner)
+	Toy Soldier (2 0) became Crimson Jazz (1 0)
+	Toy Soldier NM became Crimson Jazz (Zipliner)
+	Trick Ghost became Surveillance Robot
+	Trick Ghost (NM) became Surveillance Robot
+	Undead Pirate A became Undead Pirate C (Jumps Down)
+	Undead Pirate A (20 0) became Undead Pirate C (13 0)
+	Undead Pirate A (22 0) became Undead Pirate C (28 0)
+	Undead Pirate A (24 0) became Undead Pirate C (13 0)
+	Undead Pirate A (90 0) became Undead Pirate C (6 0)
+	Undead Pirate A (91 0) became Undead Pirate C (12 0)
+	Undead Pirate A (93 0) became Undead Pirate C (Jumps Up)
+	Undead Pirate A (Jumps Forward) became Undead Pirate C (13 0)
+	Undead Pirate A (Jumps up) became Undead Pirate C (90 0)
+	Undead Pirate B became Undead Pirate B (93 0)
+	Undead Pirate B (90 0) became Undead Pirate B (92 0)
+	Undead Pirate B (92 0) became Undead Pirate B
+	Undead Pirate B (93 0) became Undead Pirate B (90 0)
+	Undead Pirate C became Undead Pirate A (20 0)
+	Undead Pirate C (12 0) became Undead Pirate A
+	Undead Pirate C (13 0) became Undead Pirate A (Jumps Forward)
+	Undead Pirate C (2 0) became Undead Pirate A (91 0)
+	Undead Pirate C (26 0) became Undead Pirate A (Jumps up)
+	Undead Pirate C (28 0) became Undead Pirate A (22 0)
+	Undead Pirate C (6 0) became Undead Pirate A
+	Undead Pirate C (8 0) became Undead Pirate A (Jumps up)
+	Undead Pirate C (90 0) became Undead Pirate A (22 0)
+	Undead Pirate C (91 0) became Undead Pirate A (Jumps Forward)
+	Undead Pirate C (92 0) became Undead Pirate A (Jumps Forward)
+	Undead Pirate C (93 0) became Undead Pirate A (22 0)
+	Undead Pirate C (Jumps Down) became Undead Pirate A (Jumps up)
+	Undead Pirate C (Jumps Up) became Undead Pirate A (22 0)
+	Wight Knight became Rabid Dog
+	Wight Knight NM became Rabid Dog

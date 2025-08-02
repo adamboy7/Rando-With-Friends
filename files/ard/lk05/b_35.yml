@@ -1,0 +1,51 @@
+- Entities:
+  - Argument1: 20
+    Argument2: 0
+    Command: 0
+    Level: 0
+    Medal: 0
+    ObjectId: 4
+    PositionX: 2473.968017578125
+    PositionY: -183.8636016845703
+    PositionZ: 2247.22607421875
+    ReactionCommand: 0
+    RotationX: 0
+    RotationY: 1.7549058198928833
+    RotationZ: 0
+    Serial: 145
+    SpawnArgument: 1
+    SpawnDelay: 0
+    SpawnRange: 0
+    SpawnType: 1
+  - Argument1: 20
+    Argument2: 0
+    Command: 0
+    Level: 0
+    Medal: 0
+    ObjectId: 4
+    PositionX: -4129.0322265625
+    PositionY: -448.4056091308594
+    PositionZ: -2035.4010009765625
+    ReactionCommand: 0
+    RotationX: 0
+    RotationY: -1.5630816221237183
+    RotationZ: 0
+    Serial: 146
+    SpawnArgument: 0
+    SpawnDelay: 0
+    SpawnRange: 0
+    SpawnType: 1
+  EventActivators: []
+  Flag: 0
+  Id: 438
+  ReturnParameters: []
+  Signals: []
+  Teleport:
+    Door: 0
+    Place: 0
+    Unknown: 0
+    World: 0
+  Type: 1
+  Unk20: 0
+  Unk24: 0
+  WalkPath: []

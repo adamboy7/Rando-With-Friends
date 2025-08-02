@@ -1,0 +1,6 @@
+Program 0x3B
+AllocEnemy 2097152
+AllocPacket 524288
+Party W_FRIEND_ONLY
+Mission 0x11B "LK15_MS202"
+Spawn "b_60"
